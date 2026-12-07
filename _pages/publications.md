@@ -12,6 +12,15 @@ Also on [ACL Anthology](https://aclanthology.org/people/jin-zhao-6603/) and
 
 ## 2026
 
+**How Hard Is It to Identify AI-Generated Meme Ideas?**
+Xinyi Fang and **Jin Zhao**.
+*Proceedings of the 15th International Joint Conference on Natural Language
+Processing and the 5th Conference of the Asia-Pacific Chapter of the Association
+for Computational Linguistics (Volume 4: Student Research Workshop).*
+ISBN: 979-8-89176-442-2.
+[PDF](/assets/media/2026-fang-zhao-ai-generated-meme-ideas.pdf){: .btn .btn--small}
+{: style="margin-bottom:1.5em;"}
+
 **Reframing Responsibility: Framing-Aware Event Causality Identification.**
 **Jin Zhao**, Jiayi Yao, Xinrui Hu, and Nianwen Xue.
 *Proceedings of the 64th Annual Meeting of the Association for Computational
